@@ -1,0 +1,34 @@
+{
+    "presets": {
+        "glue_edge_offset": 14.0,
+        "sl_fence_glue_edge_offset": 14.0,
+        "gl_shared_gap_keepback": 0.0,
+        "glue_continuous_rows": true,
+        "glue_member_end_offset": 0.0,
+        "gl_clamp_to_sta_ends": true,
+        "gl_clamp_drop_without_sta": true,
+        "strict_preserve_gl_lines": false,
+        "preserve_gl_to_sta_overlaps": false,
+        "perimeter_nl_spacing": 152.0,
+        "field_nl_spacing": 304.8,
+        "tongue_groove_edge_offset": 14.0,
+        "square_edge_offset": 6.35,
+        "member_end_fastener_offset": 76.0,
+        "sl_fence_enforce": true,
+        "sl_fence_fastener_offset": 14.0,
+        "sl_fence_member_end_offset": 76.0,
+        "nl_perimeter_strict_from_sl": true,
+        "nl_shared_fence_x_strict": true,
+        "force_regenerate_from_sl_fence": false,
+        "sl_fence_repair": true,
+        "sl_fence_repair_tolerance_mm": 1.0,
+        "saw_cut_depth_mm": 57.0
+    },
+    "_internal": {
+        "crash_recovery_path": "Reference/CRASH_RECOVERY.md",
+        "autogen_path": "Reference/_INTERNAL_AUTOGEN.md"
+    },
+    "preset_schema_version": 20260324,
+    "script_version": "VER10A",
+    "last_folder": "C:/Users/edward/OneDrive - Alpa Lumber/Desktop/Testing/BAKVER10A"
+}

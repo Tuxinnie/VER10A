@@ -1,0 +1,6 @@
+2026-04-24 10:37:47,351 - VER10A start: script=C:\Users\edward\OneDrive - Alpa Lumber\Desktop\Testing\BAKVER10A\VER10A.pyw modified_utc=2026-04-23T17:15:01Z log=C:\Users\edward\OneDrive - Alpa Lumber\Desktop\Testing\BAKVER10A\VER10A_DEBUG.LOG internal_autogen=Reference/_INTERNAL_AUTOGEN.md crash_recovery=Reference/CRASH_RECOVERY.md
+2026-04-24 10:37:47,351 - [DIAG] For any issue investigation: check VER10A_DEBUG.LOG first (this file).
+2026-04-24 10:37:47,427 - [DEBUG TOGGLE] Debug logging ENABLED (level=DEBUG)
+2026-04-24 10:37:47,528 - Active folder set to: C:/Users/edward/OneDrive - Alpa Lumber/Desktop/Testing/BAKVER10A
+2026-04-24 10:37:47,533 - [GUI ACTION] job_csv_scan_start folders=['C:/Users/edward/OneDrive - Alpa Lumber/Desktop/Testing/BAKVER10A', 'C:/Users/edward/OneDrive - Alpa Lumber/Desktop/Testing'] preferred_stem='' require_exists=False
+2026-04-24 10:37:47,533 - [GUI ACTION] job_csv_scan_end result=(None, None, None)
